@@ -5,7 +5,7 @@ Loja virtual feita em **React** para o projeto final de Front-end da Digital Col
 
 ![Página inicial](./docs/screenshots/home.jpg)
 
-> 🔗 **Deploy:** _cole aqui o link da Vercel/Netlify depois de publicar_
+> 🔗 **Acesse o projeto online:** https://trabalho-gera-o-tech.vercel.app/
 
 ---
 
