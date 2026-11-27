@@ -1,0 +1,60 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 32px;
+  padding-bottom: 80px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: minmax(0, 700px) minmax(0, 1fr);
+  align-items: start;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+.gallery {
+  margin: 0;
+}
+
+.buyBoxColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feedback {
+  min-height: 24px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.success {
+  color: var(--success);
+}
+
+.error {
+  color: var(--error);
+}
+
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding-top: 64px;
+  padding-bottom: 96px;
+}
+
+.backLink {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+}

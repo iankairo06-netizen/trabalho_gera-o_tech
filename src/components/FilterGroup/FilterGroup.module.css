@@ -1,0 +1,36 @@
+.group {
+  border: none;
+  min-width: 0;
+}
+
+.title {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--dark-gray-2);
+  cursor: pointer;
+}
+
+.input {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  /* accent-color pinta o checkbox/radio marcado com a cor primary */
+  accent-color: var(--primary);
+  cursor: pointer;
+}

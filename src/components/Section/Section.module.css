@@ -1,0 +1,52 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.title {
+  flex: 1;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--dark-gray-2);
+}
+
+.left .title {
+  text-align: left;
+}
+
+.center .title {
+  text-align: center;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  color: var(--primary);
+  white-space: nowrap;
+  transition: gap var(--transition);
+}
+
+.link:hover {
+  gap: 12px;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 20px;
+  }
+
+  .link {
+    font-size: 16px;
+  }
+}

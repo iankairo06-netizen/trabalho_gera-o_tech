@@ -1,0 +1,19 @@
+/* min-height + flex faz o rodapé ficar sempre no fim, mesmo em páginas curtas */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+}
+
+.white {
+  background-color: var(--white);
+}
+
+/* Fundo levemente lilás usado no Figma nas páginas de produto/listagem */
+.soft {
+  background-color: var(--page-background);
+}

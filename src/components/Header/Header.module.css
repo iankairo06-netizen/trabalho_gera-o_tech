@@ -1,0 +1,195 @@
+.header {
+  background-color: var(--white);
+  padding-top: 32px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.logoLink {
+  flex-shrink: 0;
+}
+
+/* ----- Campo de busca ----- */
+.search {
+  position: relative;
+  flex: 1;
+  max-width: 560px;
+}
+
+.searchInput {
+  width: 100%;
+  height: 60px;
+  padding: 0 56px 0 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background-color: var(--light-gray-3);
+  color: var(--dark-gray-2);
+  font-size: 16px;
+  transition: border-color var(--transition);
+}
+
+.searchInput::placeholder {
+  color: var(--light-gray);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.searchButton {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  display: flex;
+  color: var(--light-gray);
+  transition: color var(--transition);
+}
+
+.searchButton:hover {
+  color: var(--primary);
+}
+
+/* ----- Cadastre-se / Entrar / Carrinho ----- */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-left: auto;
+}
+
+.signUp {
+  font-size: 16px;
+  color: var(--dark-gray-2);
+  text-decoration: underline;
+  text-decoration-color: var(--dark-gray-2);
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.signUp:hover {
+  color: var(--primary);
+}
+
+.signIn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 114px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+  transition: background-color var(--transition);
+}
+
+.signIn:hover {
+  background-color: var(--tertiary);
+}
+
+.cart {
+  position: relative;
+  display: flex;
+  margin-left: 8px;
+}
+
+/* "Indicativo" de quantidade sobre o ícone do carrinho */
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background-color: var(--primary);
+  color: var(--white);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+}
+
+/* ----- Navegação principal ----- */
+.nav {
+  margin-top: 40px;
+}
+
+.navList {
+  display: flex;
+  gap: 32px;
+  overflow-x: auto;
+}
+
+.navLink {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 16px;
+  font-size: 16px;
+  color: var(--dark-gray-2);
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.navLink:hover {
+  color: var(--primary);
+}
+
+.active {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Linha horizontal abaixo do link ativo */
+.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary);
+}
+
+/* ----- Responsivo ----- */
+@media (max-width: 1100px) {
+  .top {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .search {
+    order: 3;
+    flex-basis: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding-top: 20px;
+  }
+
+  .actions {
+    gap: 16px;
+  }
+
+  .signUp {
+    display: none;
+  }
+
+  .searchInput {
+    height: 48px;
+  }
+
+  .nav {
+    margin-top: 20px;
+  }
+}

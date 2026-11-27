@@ -1,0 +1,100 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 292px;
+  color: inherit;
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 292 / 321;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background-color: var(--white);
+  box-shadow: 0 2px 8px rgba(31, 31, 31, 0.06);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+/* Selo de desconto (verde-limão do Figma) */
+.badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 1;
+  padding: 4px 12px;
+  border-radius: 29px;
+  background-color: #e7ff86;
+  color: var(--dark-gray-2);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.type {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--light-gray);
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--dark-gray-2);
+}
+
+.card:hover .name {
+  color: var(--primary);
+}
+
+.prices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dark-gray);
+}
+
+.oldPrice {
+  font-size: 24px;
+  color: var(--light-gray);
+  text-decoration: line-through;
+}
+
+@media (max-width: 600px) {
+  .card {
+    max-width: none;
+  }
+
+  .name {
+    font-size: 16px;
+  }
+
+  .price,
+  .oldPrice {
+    font-size: 18px;
+  }
+}

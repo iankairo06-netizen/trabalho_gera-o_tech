@@ -1,0 +1,37 @@
+.panel {
+  width: 100%;
+  max-width: 308px;
+  padding: 30px;
+  border-radius: 4px;
+  background-color: var(--white);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark-gray-2);
+}
+
+.clear {
+  font-size: 14px;
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.divider {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid var(--light-gray-2);
+}
+
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}

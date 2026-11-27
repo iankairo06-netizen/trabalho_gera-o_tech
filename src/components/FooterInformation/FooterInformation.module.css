@@ -1,0 +1,28 @@
+.column {
+  min-width: 0;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.link,
+.text {
+  font-size: 16px;
+  color: var(--white);
+  line-height: 1.6;
+}
+
+.link:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}

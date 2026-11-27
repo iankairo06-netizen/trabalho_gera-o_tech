@@ -1,0 +1,28 @@
+.page {
+  display: grid;
+  grid-template-columns: 308px minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.results {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar > * {
+    max-width: none;
+  }
+}

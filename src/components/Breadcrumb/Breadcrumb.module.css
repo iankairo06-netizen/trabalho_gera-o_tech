@@ -1,0 +1,25 @@
+.breadcrumb {
+  font-size: 14px;
+  color: var(--dark-gray-2);
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.item:not(:last-child)::after {
+  content: '/';
+  margin-left: 4px;
+  color: var(--light-gray);
+}
+
+.item:first-child {
+  font-weight: 700;
+}
+
+.link:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
